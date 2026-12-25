@@ -16,7 +16,7 @@
     text-align: center;
     box-shadow: 0 4px 8px #cccccc;
 }
-@media(max-width:768px){
+@media(min-width:768px){
     .dashboard{
         grid-template-columns: 1fr 1fr;
     }
@@ -33,4 +33,10 @@
     margin-bottom: 10px;
     border-radius: 5px;
     box-sizing:border-box;
+}
+.profile-img{
+    width: 100%;
+    max-width: 150px;
+    height: auto;
+    box-sizing: border-box;
 }
